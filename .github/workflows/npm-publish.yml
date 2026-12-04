@@ -2,7 +2,8 @@ name: NPM Publish
 
 on:
   push:
-    tags: ['*']
+    tags:
+      - '**'
 
 jobs:
   publish:
