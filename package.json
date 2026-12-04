@@ -21,7 +21,7 @@
 		"storybook": "storybook dev -p 6006",
 		"storybook-web-docs": "storybook build --config-dir ./.storybook --output-dir ./docs",
 		"deploy-storybook": "gh-pages -d stories",
-		"postpublish": "bash ./.postpublish.sh"
+		"prepare": "yarn build"
 	},
 	"repository": {
 		"type": "git",
