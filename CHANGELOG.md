@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [2.10.0] - 2026-12-09
+
+### Added
+
+- **Icon** A `star_outline` icon, the outline version of `star_flat`, to show an unselected state with the same shape and position at the same size
+
 ## [2.9.0] - 2026-10-26
 
 ### Changed
